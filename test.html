@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Surprise Reveal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="center-wrapper">
+    <button 
+    onclick="document.getElementById('second-btn').hidden = false">
+      Click me
+    </button>
+
+    <div id="second-btn-wrapper" hidden>
+      <button id="second-btn"
+      onclick="document.getElementById('final-reveal').hidden = false">
+        Noo, click me
+      </button>
+    </div>
+
+    <div id="final-reveal" hidden>
+      <img src="../test/Actually he is the real anatir!!!!!.jpeg" style="height: 200px;" alt="You">
+      <p>This is You</p>
+    </div>
+  </div>
+
+  <script>
+    document.querySelector('button').onclick = () => {
+      document.getElementById('second-btn-wrapper').hidden = false;
+    };
+  </script>
+</body>
+</html>
